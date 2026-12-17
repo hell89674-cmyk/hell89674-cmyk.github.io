@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — DocPack Browser Extension</title>
+  <style>
+    body {
+      max-width: 820px;
+      margin: 40px auto;
+      padding: 0 20px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", sans-serif;
+      line-height: 1.7;
+      color: #1e293b;
+      background: #f8fafc;
+    }
+    .card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 32px 36px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+    }
+    h1 { font-size: 26px; margin-bottom: 6px; color: #0f172a; }
+    h2 { font-size: 18px; margin-top: 26px; color: #0f172a; border-bottom: 1px solid #f1f5f9; padding-bottom: 6px; }
+    p, li { font-size: 14.5px; color: #334155; }
+    .meta { font-size: 13px; color: #64748b; margin-bottom: 20px; }
+    .badge {
+      display: inline-block;
+      background: #ecfdf5;
+      color: #047857;
+      border: 1px solid #a7f3d0;
+      border-radius: 99px;
+      padding: 2px 10px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    a.back { font-size: 13px; color: #4f46e5; text-decoration: none; display: inline-block; margin-bottom: 14px; }
+    a.back:hover { text-decoration: underline; }
+    hr { border: none; border-top: 1px solid #e2e8f0; margin: 32px 0; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <a class="back" href="./index.html">&larr; All Extensions</a><br />
+    <span class="badge">100% Local Processing &middot; Zero Data Collection</span>
+    <h1>DocPack Browser Extension &mdash; Privacy Policy</h1>
+    <p class="meta">Last Updated: December 17, 2026</p>
+
+    <h2>1. Overview &amp; Zero Data Collection</h2>
+    <p><strong>DocPack</strong> ("the Extension") is a 100% client-side browser utility that converts web pages, documentation sidebar trees, and open browser tabs into clean Markdown, XML, or offline ZIP archives directly inside the user's browser.</p>
+    <p><strong>We do NOT collect, transmit, store, sell, or share any personal data, browsing history, page content, cookies, or credentials on any external server.</strong> All HTML parsing, Markdown conversion, token estimation, and ZIP archive generation occur strictly locally on your device.</p>
+
+    <h2>2. How Browser Permissions Are Used</h2>
+    <ul>
+      <li><strong><code>activeTab</code> &amp; <code>scripting</code></strong>: Used solely when you explicitly open the DocPack popup to extract and clean the readable content and documentation navigation tree of the page you are actively viewing.</li>
+      <li><strong><code>tabs</code></strong>: Used locally within the popup's "Open Tabs" checklist to list open HTTP/HTTPS tab titles and URLs in your current window so you can select which tabs to merge. Tab lists never leave your browser.</li>
+      <li><strong><code>storage</code></strong>: Used solely on your local device to remember your UI language preference, output format preference (Markdown, XML, or Obsidian Vault), and token split threshold.</li>
+      <li><strong>Optional Host Permissions (<code>http://*/*</code>, <code>https://*/*</code>)</strong>: Requested strictly on-demand at runtime only when you initiate multi-chapter/multi-tab extraction across non-active pages or offline image bundling into a local <code>.zip</code> archive.</li>
+    </ul>
+
+    <h2>3. Third-Party Services &amp; Analytics</h2>
+    <p>DocPack embeds <strong>zero</strong> third-party analytics SDKs, trackers, telemetry beacons, or remote scripts, and makes zero network requests to any developer or third-party data server.</p>
+
+    <h2>4. Chrome Web Store Limited Use Disclosure</h2>
+    <p>DocPack's use of information received from Google/Chrome APIs adheres strictly to the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
+
+    <hr />
+
+    <h1>DocPack（读包）浏览器插件 &mdash;&mdash; 隐私政策声明</h1>
+    <p class="meta">最后更新日期：2026 年 12 月 17 日</p>
+    <p><strong>DocPack（读包）</strong>是一款 <strong>100% 纯本地运行</strong>的浏览器工具，用于将当前网页、整站文档目录树及已打开标签页在本地净洗并打包为 Markdown、XML 或离线 ZIP 压缩包。</p>
+    <ul>
+      <li><strong>零数据上传</strong>：本插件没有任何后台收集服务器，<strong>绝不收集、上传、存储或出售</strong>您的任何个人身份信息、浏览记录、网页正文、Cookie 或账号凭据。</li>
+      <li><strong>纯本地存储</strong>：您的界面语言偏好、输出格式与切片选项仅保存在您本机浏览器的 <code>chrome.storage</code> 中，随时可清除或随卸载一并移除。</li>
+      <li><strong>按需最小权限</strong>：所有网页内容读取均仅在您主动点击插件图标并触发导出操作时在本地浏览器内存中完成。</li>
+    </ul>
+  </div>
+</body>
+</html>
